@@ -1,0 +1,15 @@
+-- Wording and coefficient (expressed as percentage) of each subject
+
+SELECT
+    wording,
+    (coef * 100) AS coef_pourcentage
+FROM
+    Matter;
+
+
+-- Sum of coefficient of all subject
+
+SELECT
+    SUM(coef) AS somme_coef
+FROM
+    Matter;

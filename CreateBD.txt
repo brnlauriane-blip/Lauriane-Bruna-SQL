@@ -1,0 +1,43 @@
+-- Création tableau Student
+
+CREATE TABLE Student (
+    numstud int,
+    name varchar(255),
+    firstname varchar(255),
+    dateofbirth date,
+    street varchar(255),
+    postalcod varchar(255),
+    city varchar(255),
+    PRIMARY KEY (numstud)
+);
+
+-- Création tableau Test
+
+CREATE TABLE Test (
+    numtest int,
+    testdate date,
+    place varchar(255),
+    codemat varchar(255),
+    PRIMARY KEY (numtest),
+    FOREIGN KEY (codemat) REFERENCES Matter(codemat)
+);
+
+-- Création tableau Notation
+
+CREATE TABLE Notation (
+    numstud int,
+    numtest int,
+    score float(53),
+    PRIMARY KEY (numstud, numtest),
+    FOREIGN KEY (numstud) REFERENCES Student(numstud),
+    FOREIGN KEY (numtest) REFERENCES Test(numtest)
+);
+
+-- Création tableau Matter
+
+CREATE TABLE Matter (
+    codemat varchar(255),
+    wording varchar(255),
+    coef float(53),
+    PRIMARY KEY (codemat)
+);

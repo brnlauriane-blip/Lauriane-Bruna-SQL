@@ -1,0 +1,45 @@
+-- List of all students
+
+SELECT
+    *
+FROM 
+    Student;
+
+-- List of all student, sorted in reverse alphabetical order; j'ai décidé de mettre le nom de famille car c'est ce qu'on utilise le plus en France
+
+SELECT
+    *
+FROM 
+    Student
+ORDER BY
+    name DESC;
+
+-- Last name and first name of student domiciled in Lyon
+
+SELECT
+    name,
+    firstname
+FROM
+    Student
+WHERE 
+    city = 'Lyon';
+
+-- Last name, first name and city of student whose city contains the string 'LL'
+
+SELECT
+    name,
+    firstname,
+    city
+FROM
+    Student
+WHERE
+    city LIKE '%LL%';
+
+-- First name of student with Dupont, Durant or Martin names
+
+SELECT
+    firstname
+FROM
+    Student
+WHERE 
+    name IN ('Dupont', 'Durand', 'Martin');

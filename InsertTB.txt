@@ -1,0 +1,62 @@
+INSERT INTO
+    Student (numstud, name, firstname, dateofbirth, street, postalcod, city)
+VALUES
+    (1, 'Albert', 'Richard', '2002-10-23', '36 avenue des Champs Elysées', '75008', 'PARIS'),
+    (2, 'Dubois', 'Patrick', '1997-03-14', '325 rue Rivoli', '75004', 'PARIS'),
+    (3, 'Dupont', 'Lizzie', '2003-01-14', '1 rue Alphonse Leroy', '59800', 'LILLE' ),
+    (4, 'Durand', 'Brendan', '2002-12-14', '156 rue du Taur', '31000', 'TOULOUSE'),
+    (5, 'Martin', 'Michele', '2000-05-25', '54 place Victoire', '33000', 'BORDEAUX'),
+    (6, 'Pichon', 'Pippa', '2002-08-25', '654 rue du Panier', '13002', 'MARSEILLE'),
+    (7, 'Sauvage', 'Alma', '1999-03-13', '5 place Victor Hugo', '38000', 'GRENOBLE');
+
+INSERT INTO
+    Matter (codemat, wording, coef)
+VALUES 
+    ('CHIM', 'Chimie', 1.6),
+    ('MATH', 'Mathématique', 2),
+    ('PHILO', 'Philosophie', 2.2);
+
+
+INSERT INTO
+    Test (numtest, testdate, place, codemat)
+VALUES
+    (1, '2014-02-11', 'S145', 'CHIM'),
+    (2, '2014-03-20', 'S895', 'MATH'),
+    (3, '2014-01-01', 'S366', 'PHILO'),
+    (4, '2014-05-22', 'S460', 'CHIM'),
+    (5, '2014-11-16', 'S102', 'MATH');
+
+INSERT INTO
+    Notation (numstud, numtest, score)
+VALUES
+    (1, 1, 13),
+    (1, 2, 12),
+    (1, 3, 15),
+    (1, 4, 19),
+    (1, 5, 5),
+    (2, 1, 14),
+    (2, 2, 17),
+    (2, 3, 3),
+    (2, 5, 10),
+    (3, 1, 13),
+    (3, 2, 1),
+    (3, 5, 20),
+    (4, 1, 0),
+    (4, 2, 14),
+    (4, 3, 11),
+    (4, 4, 17),
+    (4, 5, 8),
+    (5, 1, 9),
+    (5, 2, 16),
+    (5, 4, 2),
+    (5, 5, 11),
+    (6, 1, 15),
+    (6, 2, 0),
+    (6, 3, 20),
+    (6, 4, 14),
+    (6, 5, 6),
+    (7, 1, 16),
+    (7, 2, 1),
+    (7, 3, 2),
+    (7, 4, 14),
+    (7, 5, 18);
